@@ -129,6 +129,10 @@ and why the one-paragraph summary was the worst place for an overclaim.
 tablet found in minutes what about 1,500 checks hadn't, the same-afternoon fix and what it pushed out of
 place, and the test count I had to correct.
 
+**[Thirty-two green checks](writing/thirty-two-green-checks.md)** — my son said a game's enemy hive was broken
+while all 32 of its checks passed: a bug one of the checks was protecting, one that no test had ever flown
+into, and why the report came first.
+
 **[Four learning apps, one engine](writing/four-apps-one-engine.md)** — a case study of the practice apps I
 designed for my own classes, a teacher-test candidate and a preschooler: one shared engine, 70,800 generated
 problems checked, and an AI tutor graded on 48 live replies without giving away an answer.
