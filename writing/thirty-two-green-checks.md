@@ -9,8 +9,8 @@ You thin the swarm, the hive is stunned for ten seconds, and you hit it. Beat it
 after five minutes of play.
 
 As with my other projects, an assistant wrote the code from my direction. My part here was taking
-the report seriously, guessing at the cause, deciding what "fixed" meant, and running the public
-deploy myself.
+the report seriously, guessing at the cause, saying yes to the fix, and running the public deploy
+myself.
 
 ---
 
@@ -57,9 +57,9 @@ Bosses and a few big ships are excused from that line. The hive had been left of
 One bump destroyed a hive at full health, for about one point of damage to the player. Then the
 five-minute wait began, and if you stayed nearby, it never ended.
 
-Thirty-two checks had missed it for a simple reason. The tests parked the ship at a distance and
-shot at the hive, or removed it directly to see what came next. They fought it the way the design
-said to. None of them ever flew into it.
+Thirty-two checks had missed it for a simple reason. The tests kept the ship at a distance and
+knocked out the swarm and the hive by command, to see what came next. They followed the fight the
+way it was designed. None of them ever flew into it.
 
 ## 5. The fix
 
